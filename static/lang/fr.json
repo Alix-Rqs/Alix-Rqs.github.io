@@ -4,7 +4,7 @@
     "projects":"Projets",
     "skills":"Compétences",
     "contact":"Contact"},
-    "welcome":"Bienvenue sur mon portfolio!",
+    "welcome":"Etudiant en BUT Réseaux et Télécommunications",
     "home-btn1":"Voir mes projets",
     "home-btn2":"Me contacter",
 
@@ -37,6 +37,9 @@
     "sysnet_pro5":{"title":"MITM Proxy","content":["Développement de trois scripts Python avec Scapy pour apprendre à intercepter et manipuler les paquets circulants sur le réseau","ARP poisoning entre une cible et un routeur","Interception, modifications et relais des requêtes réseau."]},
     "sysnet_pro6":{"title":"Mini SOC Lab","content":["Kibana et Elasticsearch déployés sur une VM Debian, accédée à distance via un VPN WireGuard","Elastic Agent installé sur un Raspberry Pi, collectant et envoyant les logs système et ceux de Suricata","Suricata tourne sur le Raspberry Pi et surveille l'interface utilisée par hostapd en mode AP"]},
 
+    "administrate":"Administrer",
+    "connect":"Connecter",
+    "programming":"Programmer",
 
     "skills_intro":"Technologies et outils avec lesquels je suis familier :",
     "development":"Développement",

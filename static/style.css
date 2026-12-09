@@ -19,7 +19,7 @@ html {
     --light: #400e89;
     --nav-btn: linear-gradient(135deg,#41154a,#372278);
     --pink-nav-btn: linear-gradient(135deg, #41154a, #ca2b66);
-    --strings-color: linear-gradient(90deg, #9662e1, #33A6cc);
+    --strings-color: linear-gradient(90deg, #9662e1, #393bd2);
     --purple-var:#4364e3;
     --light-pink: #fd5ff9;
     --red-pink: #ca2b66;
@@ -31,7 +31,9 @@ html {
 
 
 body{
-    background:var(--main-bg);
+    background:url('./images/main_bg.jpg');
+    background-attachment: fixed;
+    background-size: cover;
     font-family:'Poppins', sans-serif;;
     border:var(--fat-border);
     box-sizing: border-box;
@@ -47,13 +49,18 @@ body{
     overflow:hidden
 }
 
+h1{
+    font-size:max(35px,3.5vw);  
+}
+
 h2{
-    font-size:max(30px,3vw);
+    font-size:max(25px,2.5vw);
     padding-bottom:5px;
 }
 
+
 #overlay h3{
-    font-size:max(25px,3vw);
+    font-size:max(25px,2.8vw);
     padding: 1vh 2rem
 }
 
@@ -144,7 +151,6 @@ a:hover, a:active{
 
 .nav a:hover, .nav a:active{
     background: var(--light) !important;
-    position:relative;
     z-index:0;
     border-radius: 20px;
     transition: 0.1s;
@@ -171,7 +177,7 @@ a:hover, a:active{
 
 #home {
     background: var(--main-bg);
-    background: radial-gradient(var(--main-bg2),var(--light),var(--main-bg) 60%);
+    background: radial-gradient(var(--main-bg2),var(--light),transparent 60%);
     height:90svh;
     position: relative;
     display:flex;
@@ -394,7 +400,7 @@ hr {
 /*** About ***/
 
 #about {
-    background:linear-gradient( var(--main-bg) 95%, var(--main-bg2));
+    background:linear-gradient(transparent, var(--dark));
     padding:8svh 2rem;
     position:relative;
     height:100svh;
@@ -666,7 +672,7 @@ hr {
     scroll-behavior: smooth;
 
     background: linear-gradient(90deg, #2a0480,var(--light));
-    background: var(--main-bg);
+    background: #000a25e0;
 }
 
 #projects_main h2::after{
@@ -779,7 +785,7 @@ hr {
   position: absolute;
   width: 40vw;
   height: 40vw;
-  background: radial-gradient(var(--dark),transparent 90%);
+  background: radial-gradient(var(--dark),transparent 75%);
   border-radius: 50px;
   bottom: -25%;
   left: -25%;
@@ -1161,7 +1167,7 @@ hr {
 /*** Skills ***/
 #skills {
     display:flex;
-    background:linear-gradient(var(--main-bg),black);
+    background:linear-gradient(var(--main-bg),#0000, black);
     position:relative;
     overflow: hidden;
     min-height:100svh;
@@ -1186,7 +1192,7 @@ hr {
     z-index:1
 }
 
-.domain_block{
+.domain_block {
     border: 1px solid #363359;
     background-color: #ffffff0a;
     backdrop-filter: blur(10px);
@@ -1198,6 +1204,61 @@ hr {
     box-sizing: border-box;
     border-radius: 15px;
     transition: 0.3s;
+}
+
+.SAE {
+    flex:100%;
+    padding:1rem;
+    display: block;
+    position:relative;
+    background: var(--light);
+}
+
+
+
+.SAE_up{
+    display: flex;
+    gap:2rem;
+    align-items: center;
+    box-sizing: border-box;
+    border-bottom:1px solid var(--dark)
+}
+
+.SAE_down{
+    background:var(--dark);
+    display: flex;
+    flex-wrap: wrap;
+    padding:1rem;
+    border-radius:10px;
+
+}
+
+
+.SAE_pro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:0.5rem;
+}
+
+.SAE_pro img{
+    height: 45px;
+    width:45px;
+}
+
+.hidden {
+    height:0;
+    opacity:0;
+    padding:0;
+}
+
+.open_skills_menu {
+    position: absolute;
+    right:2rem;
+    top:0.5rem;
+    transform: rotate(-90deg);
+    height: 75px !important;
+    width:75px !important;
 }
 
 .domain_block h3{
@@ -1292,6 +1353,9 @@ hr {
     animation: cloud infinite 45s linear;
 }
 
+
+
+
 @keyframes cloud{
     0%{
         transform:translateX(-100vw)
@@ -1375,7 +1439,7 @@ hr {
     display:flex;
     align-items: center;
     justify-content: space-evenly;
-    background: linear-gradient(var(--main-bg2), transparent 10%)
+    background: linear-gradient(var(--main-bg2), var(--main-bg) 10%)
 }
 
 #contact .img_box{
@@ -1541,6 +1605,63 @@ hr {
 }
 
 
+#credits {
+    text-align: center;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    color:var(--font-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size:max(20px,1.3vw);
+    transition:0.5s;
+    display:block;
+    box-sizing: border-box;
+    background-color: var(--dark);
+    border-top: 1px solid var(--light);
+    box-shadow: 2px 0 10px 5px var(--main-bg2);
+}
+
+#credits:hover, #credits:active{
+    background-color: white;
+    color:var(--dark);
+}
+
+.legal .main{
+    padding:0 1rem;
+    margin:0 auto;
+    width:65%;
+}
+
+.legal h1{
+    background-color: var(--dark);
+    padding:1rem;
+    border-top:1px solid var(--light);
+    border-bottom:1px solid var(--light)
+}
+
+.legal h2{
+    margin: 2rem 0 0.5rem 0;
+    padding:0
+}
+
+.legal h3{
+    font-size:max(20px,2vw);
+    padding-left: 1rem;
+    margin-top: 1rem;
+
+}
+
+.legal p {
+    padding-left: 2rem;
+    margin:0.5rem 0 1rem 0;
+}
+
+.legal a {
+    color:var(--light-pink)
+}
+
+
+
 @keyframes vibrate {
   0% { transform: rotate(0deg) translateY(100%); }
   10% { transform: rotate(-1deg) translateY(100%); }
@@ -1591,7 +1712,7 @@ hr {
         padding-top:calc(40px + 0.5rem);
         transform: translateX(100%);
         height:100svh;
-        width:50vw;
+        width:min(50vh,200px);
         text-align: center;
         justify-content:start;
     }
@@ -1785,7 +1906,10 @@ hr {
 
     #contact{
         padding-top:125px;
+        justify-content: center;
     }
+
+   
 }
 
 
