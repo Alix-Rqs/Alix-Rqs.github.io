@@ -16,7 +16,8 @@ close_btn.addEventListener("click",()=>{
 const observerOptions = {
     root: null,
     rootMargin: '0px',
-    threshold: 0.75,
+    threshold: 0.5,
+
 };
 
 const img_selection_zone = document.querySelector('.img_selection')
@@ -173,6 +174,7 @@ const observer = new IntersectionObserver((entries) => {
 
             const activeBtn = document.querySelector(`.nav a[href="#${id}"]`);
             select_nav(activeBtn);
+            console.log(id)
         }
     });
 }, observerOptions);

@@ -34,6 +34,7 @@ body{
     background:url('./images/main_bg.jpg');
     background-attachment: fixed;
     background-size: cover;
+    background-position: center;
     font-family:'Poppins', sans-serif;;
     border:var(--fat-border);
     box-sizing: border-box;
@@ -238,7 +239,7 @@ a:hover, a:active{
 .flex-box p{
     position: relative;
     padding-bottom: 10px;
-    width: max-content;
+    text-align: center;
 }
 
 .flex-box p::after{
@@ -1625,16 +1626,23 @@ hr {
     background-color: white;
     color:var(--dark);
 }
-
+.legal {
+    background: url("./images/test10.jpg");
+    background-position: center;
+    background-size: cover;
+}
 .legal .main{
-    padding:0 1rem;
-    margin:0 auto;
-    width:65%;
+    padding:0 2rem;
+    margin: auto;
+    width:max(65%);
+    background-color: var(--main-bg);
+    box-sizing: border-box;
 }
 
 .legal h1{
     background-color: var(--dark);
     padding:1rem;
+    margin-bottom: 1rem;
     border-top:1px solid var(--light);
     border-bottom:1px solid var(--light)
 }
@@ -1909,6 +1917,14 @@ hr {
         justify-content: center;
     }
 
+  
+    .legal .main, .legal h1 {
+        width:100%;
+    }
+
+    body{
+        background: var(--main-bg);
+    }
    
 }
 
