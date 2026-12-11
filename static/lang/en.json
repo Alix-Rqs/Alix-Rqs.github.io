@@ -4,14 +4,14 @@
     "projects":"Projects",
     "skills":"Skills",
     "contact":"Contact"},
-    "welcome":"Welcome to my portfolio!",
+    "welcome":"Student in Networking & Telecom",
     "home-btn1":"View projects",
     "home-btn2":"Contact me",
 
     "ab1":{"title":"High School Diploma", "loc":"Lycée Pasteur, Hénin-Beaumont","more":"Specializing in Mathematics and Biology"},
     "ab2":{"title":"Major in Japanese language, history and society", "loc":"University of Lille",  "more":"JLPT N1 (C1)"},
     "ab3":{"title":"Exchange Year (Japan)", "loc":"Nagoya University of Foreign Studies"},
-    "ab4":{"title":"BUT Networking & Telecom", "loc":"IUT of Béthune"},
+    "ab4":{"title":"Networking & Telecom BUT", "loc":"IUT of Béthune"},
 
     "pro_intro":"Here are some projects I have worked on in my free time. Feel free to ask for more information",
     "web":"Web Development",
@@ -37,6 +37,10 @@
     "sysnet_pro5":{"title":"MITM Proxy","content":["Development of 3 Scapy scripts to learn packet interception and manipulation","ARP poisoning between a target and a router","Intercepting, rewriting and forwarding requests"]},
     "sysnet_pro6":{"title":"Mini SOC Lab","content":["Kibana and Elasticsearch deployed on a Debian VM, remotely accessed through a WireGuard VPN","Elastic Agent installed on a Raspberry Pi, collecting and sending Suricata and system logs","Suricata is running on the Raspberry Pi and monitoring the interface used by hostapd in AP mode"]},
 
+
+    "administrate":"Administrate",
+    "connect":"Connect",
+    "programming":"Program",
 
     "skills_intro":"Technologies and tools I am familiar with :",
     "development":"Development",

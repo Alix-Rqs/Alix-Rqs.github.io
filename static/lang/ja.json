@@ -5,7 +5,7 @@
     "skills":"スキル",
     "contact":"連絡先"},
 
-    "welcome":"私のポートフォリオへようこそ!",
+    "welcome":"ネットワーク・通信専攻の大学生",
     "home-btn1":"プロジェクトを見る",
     "home-btn2":"お問い合わせ",
 
@@ -38,6 +38,9 @@
     "sysnet_pro5":{"title":"MITMプロキシ","content":["Scapyを使用した3つのプログラムの開発","パケットの受信、書き換え、転送機能"]},
     "sysnet_pro6":{"title":"Mini SOC Lab","content":["KibanaとElasticsearchをDebianのVM上に構築し、WireGuard VPN経由でアクセス","Raspberry PiにElastic Agentを導入し、 Suricataとシステムのログを収集してElasticsearchに送信","Raspberry Pi上でSuricataを稼働させ、hostapdがAPモードで使うインターフェイスを監視"]},
 
+    "administrate":"管理",
+    "connect":"接続",
+    "programming":"プログラミング",
 
     "skills_intro":"馴染みのある技術・ツール :",
     "development":"開発",
