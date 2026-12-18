@@ -177,7 +177,7 @@ a:hover, a:active{
 
 #home {
     background: var(--main-bg);
-    background: radial-gradient(var(--main-bg2),var(--light),transparent 60%);
+    background: radial-gradient(var(--main-bg2),#400e89a8,transparent 60%);
     height:90svh;
     position: relative;
     display:flex;
@@ -401,9 +401,8 @@ hr {
 
 #about {
     background:linear-gradient(transparent, var(--dark));
-    padding:8svh 2rem;
+    padding:8svh 5%;
     position:relative;
-    height:100svh;
     box-sizing: border-box;
 }
 #about::after {
@@ -510,14 +509,6 @@ hr {
 }
 
 
-/* @keyframes dragon{
-    0%,40%{
-        transform: translateY(20px);
-    } 20%{
-        transform:translateY(-20px)
-    }
-} */
-
 
 .about_container #chronology_bar{
     margin:1.5rem 0;
@@ -608,10 +599,7 @@ hr {
     .top{
         align-items: end;
     }
-    #about{
-        height:100svh;
-    }
-
+ 
     #about h2{
         margin-bottom: 0;
     }
@@ -636,6 +624,61 @@ hr {
         transform: rotate(-90deg) translateY(-40%);
     }
 
+
+    .scolaire {
+        height:60svh
+    }
+
+    .cv {
+        display: flex;
+        justify-content: center;
+        gap:2rem
+    }
+
+    .exp_pro, .autre {
+        width: 40%;
+        height:100%;
+    }
+
+    .content_cv{
+        border-left:1px solid var(--purple-var);
+        height: 100%;
+        margin-left:1rem;
+    }
+
+    .cv h3{
+        color:var(--purple-var)
+    }
+
+    .cv h4{
+        position: relative;
+        padding-left: 20px;
+        margin-top: 1.5rem;
+
+    }
+    
+    .cv h4::after{
+        position: absolute;
+        top:5px;
+        left:-10px;
+        background-color: var(--purple-var);
+        border:1px solid black;
+        height:20px;
+        width: 20px;
+        border-radius: 50%;
+        content:"";
+        box-sizing: border-box;
+    }
+
+    .cv p {
+        padding-left: 25px;
+    }
+
+    .cv date {
+        color:#adadad;
+        font-style: italic;
+        font-size: smaller;
+    }
 /*** Projects ***/
 #projects {
     display:flex;
@@ -715,16 +758,22 @@ hr {
     box-shadow: inset 0 0 5px var(--purple);
 }
 
+.btn:last-child {
+    border: 1px solid var(--purple);
+}
+
 
 
 .btn{
     display:flex;
     align-items: center;
-    flex-direction: column;    min-height:80%;
+    flex-direction: column;    
+    min-height:80%;
     width:40%;
     padding:1rem;
     border-radius: 15px;
     position: relative;
+    border:1px solid var(--main-bg3)
 }
 
 .btn::after{
@@ -898,7 +947,7 @@ hr {
     flex:9;
     display:flex;
     justify-content: center;
-    gap:2rem;
+    gap:1rem;
     height:100%;
     padding:1rem 2rem;
     box-sizing: border-box;
@@ -945,9 +994,6 @@ hr {
     transition: 0.3s;
     overflow-y: auto;
     overflow-x:hidden;
-
-
-    line-height: 1.8rem;
 }
 
 #net_projects .pro_box{
@@ -1035,7 +1081,6 @@ hr {
 
 .span_box li{
     margin: 1rem 0;
-    font-size:max(15px,1.2vw);
 }
 
 .span_box ul{
@@ -1749,6 +1794,10 @@ hr {
 
 
     /* ABOUT */
+    date{
+        color:#b1b1b1;
+        font-style: italic;
+    }
   
     .about_block{
         width:100% 
@@ -1783,10 +1832,7 @@ hr {
         gap:20% ;
     }
 
-    #about{
-        height:80svh;
-    }
-
+    
     #about h2{
         margin-bottom: 0;
     }
@@ -1797,11 +1843,22 @@ hr {
         margin: 0 1rem
     }
 
-    .about_container{
-        flex-direction: row;
-        height:90%
+    .scolaire {
+        height: 90svh;
     }
 
+    .about_container{
+        flex-direction: row;
+    }
+
+    .cv {
+        flex-direction: column;
+    }
+
+    .exp_pro, .autre{
+        width: 100%;
+    }
+   
 
 
 
