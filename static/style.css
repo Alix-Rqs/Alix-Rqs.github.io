@@ -60,7 +60,7 @@ h2{
 
 
 #overlay h3{
-    font-size:max(25px,2.8vw);
+    font-size:max(25px,2.5vw);
     padding: 1vh 2rem
 }
 
@@ -499,7 +499,7 @@ hr {
 
 
 .about_block:hover::after{
-    opacity:0.5
+    opacity:0.7
 }
 
 .certif{
@@ -642,7 +642,7 @@ hr {
     overflow-x: hidden;
     overflow-y:hidden;
     scroll-snap-type: x mandatory;
-    height:100svh;
+    height:95svh;
 
 }
 #projects h2{
@@ -847,7 +847,7 @@ hr {
 #web_projects, #net_projects {
     position:relative;
     background:var(--dark);
-    min-height:100svh;
+    min-height:95svh;
     display:flex;
     align-items: center;
     gap: 2rem;
@@ -873,7 +873,7 @@ hr {
     justify-content: space-evenly;
     align-items: center;
     width:100%;
-    bottom:5%;
+    bottom:10%;
     padding-right:10vw;
     box-sizing: border-box;
 }
@@ -898,6 +898,7 @@ hr {
     flex:9;
     display:flex;
     justify-content: center;
+    gap:2rem;
     height:100%;
     padding:1rem 2rem;
     box-sizing: border-box;
@@ -1017,7 +1018,7 @@ hr {
 }
 
 .vignettes span{
-    font-size:max(12px,1.2vw);
+    font-size:max(12px,1vw);
     background-color: var(--main-bg3);
 
 }
@@ -1095,6 +1096,7 @@ hr {
     top:0;
     height:100%;
     cursor: pointer;
+    filter:invert(1)
 }
 
 .assets_section{
@@ -1233,8 +1235,7 @@ hr {
     flex-wrap: wrap;
     padding:1rem;
     border-radius:10px;
-    height:100px;
-    transition:0.3s;
+    transition:0.3s, opacity 0s;
 
 }
 
@@ -1254,8 +1255,8 @@ hr {
 }
 
 .SAE_pro img{
-    height: 40px;
-    width:40px;
+    height: 30px;
+    width:30px;
 }
 
 .hidden {
@@ -1643,7 +1644,7 @@ hr {
     background-size: cover;
 }
 .legal .main{
-    padding:0 3rem;
+    padding:0 3rem 3rem 3rem;
     margin: auto;
     background-color: var(--main-bg);
     box-sizing: border-box;
@@ -1676,7 +1677,7 @@ hr {
     margin:0.5rem 0 1rem 0;
 }
 
-.legal a {
+.legal a, #overlay a {
     color:var(--light-pink)
 }
 

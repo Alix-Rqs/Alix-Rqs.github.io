@@ -220,7 +220,7 @@ pro_boxes.forEach((box) => {
         b_text_box.textContent = ""
         s_text.forEach((el)=>{
             const new_el = document.createElement("p")
-            new_el.textContent = el.textContent
+            new_el.innerHTML = el.innerHTML
             b_text_box.appendChild(new_el)
         })
 
@@ -249,7 +249,7 @@ pro_boxes.forEach((box) => {
         /* Add images */
         if (tot_img){
             for (let i = 0; i < tot_img; i++) {
-                const new_img = `<img src='./static/images/projects/${pro_name}${i}.png'>`
+                const new_img = `<img id="ov_${i}" src='./static/images/projects/${pro_name}${i}.png'>`
                 img_wrapper.insertAdjacentHTML("beforeend", new_img)
                 img_selection_zone.appendChild(document.createElement("span"))
         }
