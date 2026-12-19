@@ -14,21 +14,21 @@
     "ab4":{"title":"BUT Réseaux & Télécom", "loc":"IUT de Béthune"},
 
     "exp_title":"Expérience professionelle",
-    "exp1":{"title":"CER Tutorat en langues – Japonais ","content":"Maison des langues – Université d’Artois - Animation d’atelier linguistique en japonais","date":"(Oct 2026 – Juin 2027)"},
-    "exp2":{"title":"Tuteur de FLE (Français langue étrangère) ","content":"Université de Lille – campus pont-de-bois - Animer des ateliers de conversation pour étudiants étrangers","date":"(Sep 2025 – Janv 2026)"},
-    "exp3":{"title":"Tuteur de FLE (Français langue étrangère) ","content":"Nagoya University of foreign studies – Nisshin (Japon) - Animer des ateliers de conversations pour étudiants japonais","date":"(Sep 2024 – Juin 2025)"},
-    "exp4":{"title":"Service en restauration ","content":"Restaurant Hama-sushi, Nisshin (Japon) - Assurer le service client","date":"(Mars 2025 – Avril 2025)"},
+    "exp1":{"title":"CER Tutorat en langues – Japonais ","content":"Maison des langues – Université d’Artois - Animation d’atelier linguistique en japonais","time":"(Oct 2026 – Juin 2027)"},
+    "exp2":{"title":"Tuteur de FLE (Français langue étrangère) ","content":"Université de Lille – campus pont-de-bois - Animer des ateliers de conversation pour étudiants étrangers","time":"(Sep 2025 – Janv 2026)"},
+    "exp3":{"title":"Tuteur de FLE (Français langue étrangère) ","content":"Nagoya University of foreign studies – Nisshin (Japon) - Animer des ateliers de conversations pour étudiants japonais","time":"(Sep 2024 – Juin 2025)"},
+    "exp4":{"title":"Service en restauration ","content":"Restaurant Hama-sushi, Nisshin (Japon) - Assurer le service client","time":"(Mars 2025 – Avril 2025)"},
 
 
     "other_title":"Langues et Apprentissages",
-    "english":{"title":"Anglais","cert":"C1 (Certification Cambridge) ","date":"(juillet 2023)"},
-    "japanese":{"title":"Japonais","cert":"B2-C1 (JLPT N1) ","date":"(juillet 2026)"},
+    "english":{"title":"Anglais","cert":"C1 (Certification Cambridge) ","time":"(juillet 2023)"},
+    "japanese":{"title":"Japonais","cert":"B2-C1 (JLPT N1) ","time":"(juillet 2026)"},
 
-    "cisco1":{"title":"Essentiels de Python 1 ","date":"(Dec 2026)"},
-    "cisco2":{"title":"Introduction to Cybersecurity","date":"(Sept 2026)"},
-    "cisco3":{"title":"Networking Devices and Initial Configuration ","date":"(Mars 2026)"},
-    "cisco4":{"title":"Computer Hardware Basics ","date":"(Fev 2026)"},
-    "cisco5":{"title":"Notions de base sur les réseaux ","date":"(Fev 2026)"},
+    "cisco1":{"title":"Essentiels de Python 1 ","time":"(Dec 2026)"},
+    "cisco2":{"title":"Introduction to Cybersecurity","time":"(Sept 2026)"},
+    "cisco3":{"title":"Networking Devices and Initial Configuration ","time":"(Mars 2026)"},
+    "cisco4":{"title":"Computer Hardware Basics ","time":"(Fev 2026)"},
+    "cisco5":{"title":"Notions de base sur les réseaux ","time":"(Fev 2026)"},
 
 
     "pro_intro":"Voici quelques projets réalisés durant mon temps libre. N'hésitez pas à me contacter pour en savoir plus",

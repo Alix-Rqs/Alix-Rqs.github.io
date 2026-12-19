@@ -508,7 +508,10 @@ hr {
     font-size:small
 }
 
-
+time{
+    color:#b1b1b1;
+    font-style: italic;
+}
 
 .about_container #chronology_bar{
     margin:1.5rem 0;
@@ -641,13 +644,13 @@ hr {
     }
 
     .content_cv{
-        border-left:1px solid var(--purple-var);
+        border-left:1px solid var(--red-pink);
         height: 100%;
         margin-left:1rem;
     }
 
     .cv h3{
-        color:var(--purple-var)
+        color:var(--red-pink)
     }
 
     .cv h4{
@@ -661,8 +664,7 @@ hr {
         position: absolute;
         top:5px;
         left:-10px;
-        background-color: var(--purple-var);
-        border:1px solid black;
+        background-color: var(--red-pink);
         height:20px;
         width: 20px;
         border-radius: 50%;
@@ -674,7 +676,7 @@ hr {
         padding-left: 25px;
     }
 
-    .cv date {
+    .cv time {
         color:#adadad;
         font-style: italic;
         font-size: smaller;
@@ -1296,7 +1298,13 @@ hr {
     flex:none;
     flex-shrink: 1;
     background-color: #5e2da6;
+    box-shadow: 2px 2px 2px var(--purple);
 
+}
+
+.SAE_pro:hover{
+    box-shadow: none;
+    transform: translate(2px,2px);
 }
 
 .SAE_pro img{
@@ -1794,10 +1802,7 @@ hr {
 
 
     /* ABOUT */
-    date{
-        color:#b1b1b1;
-        font-style: italic;
-    }
+
   
     .about_block{
         width:100% 

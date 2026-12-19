@@ -13,6 +13,23 @@
     "ab3":{"title":"Exchange Year (Japan)", "loc":"Nagoya University of Foreign Studies"},
     "ab4":{"title":"Networking & Telecom BUT", "loc":"IUT of Béthune"},
 
+
+    "exp_title":"Professional Experience",
+    "exp1":{"title":"Japanese Language Tutor – CER","content":"Maison des Langues – University of Artois - Leading Japanese language workshops","time":"(Oct 2026 – Jun 2027)"},
+    "exp2":{"title":"FLE Tutor (French as a Foreign Language)","content":"University of Lille – Pont-de-Bois Campus - Leading conversation workshops for international students","time":"(Sep 2025 – Jan 2026)"},
+    "exp3":{"title":"FLE Tutor (French as a Foreign Language)","content":"Nagoya University of Foreign Studies – Nisshin (Japan) - Leading conversation workshops for Japanese students","time":"(Sep 2024 – Jun 2025)"},
+    "exp4":{"title":"Restaurant Service Staff ","content":"Hama-Sushi Restaurant, Nisshin (Japan) - Providing customer service","time":"(Mar 2025 – Apr 2025)"},
+
+    "other_title":"Languages and Learning",
+    "english":{"title":"English","cert":"C1 (Cambridge Certification)","time":"(July 2023)"},
+    "japanese":{"title":"Japanese","cert":"B2–C1 (JLPT N1)","time":"(July 2026)"},
+
+    "cisco1":{"title":"Python Essentials 1","time":"(Dec 2026)"},
+    "cisco2":{"title":"Introduction to Cybersecurity","time":"(Sep 2026)"},
+    "cisco3":{"title":"Networking Devices and Initial Configuration","time":"(Mar 2026)"},
+    "cisco4":{"title":"Computer Hardware Basics","time":"(Feb 2026)"},
+    "cisco5":{"title":"Networking Basics","time":"(Feb 2026)"},
+    
     "pro_intro":"Here are some projects I have worked on in my free time. Feel free to ask for more information",
     "web":"Web Development",
     "web_intro":"These websites and web applications are locally hosted only ",

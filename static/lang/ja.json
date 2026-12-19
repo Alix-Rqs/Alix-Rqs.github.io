@@ -14,6 +14,22 @@
     "ab3":{"title":"一年留学(日本)", "loc":"名古屋外国語大学"},
     "ab4":{"title":"大学技術学士（BUT）ネットワーク・通信専攻", "loc":"ベテューヌ IUT (大学技術短期大学部)"},
 
+    "exp_title":"職務経験",
+    "exp1":{"title":"日本語講師（CER）","content":"アルトワ大学 語学センター - 日本語講座の企画・運営","time":"(2026年10月～2027年6月)"},
+    "exp2":{"title":"フランス語講師（FLE・外国語としてのフランス語）","content":"リール大学 ポン・ド・ボワ・キャンパス - 留学生を対象としたフランス語会話ワークショップの実施","time":"(2025年9月～2026年1月)"},
+    "exp3":{"title":"フランス語講師（FLE・外国語としてのフランス語）","content":"名古屋外国語大学（日進市・日本） - 日本人学生を対象としたフランス語会話ワークショップの実施","time":"(2024年9月～2025年6月)"},
+    "exp4":{"title":"飲食店スタッフ ","content":"はま寿司（日進市・日本） - 接客業務を担当","time":"(2025年3月～2025年4月)"},
+
+    "other_title":"語学・資格",
+    "english":{"title":"英語","cert":"C1（ケンブリッジ英語検定）","time":"(2023年7月)"},
+    "japanese":{"title":"日本語","cert":"B2～C1（日本語能力試験 JLPT N1）","time":"(2026年7月)"},
+
+    "cisco1":{"title":"Python Essentials 1","time":"(2026年12月)"},
+    "cisco2":{"title":"Introduction to Cybersecurity","time":"(2026年9月)"},
+    "cisco3":{"title":"Networking Devices and Initial Configuration","time":"(2026年3月)"},
+    "cisco4":{"title":"Computer Hardware Basics","time":"(2026年2月)"},
+    "cisco5":{"title":"Networking Basics","time":"(2026年2月)"},
+
     "pro_intro":"以下は、時間のある時に取り組んだプロジェクト。詳細について知りたい方はどうぞお気軽にご連絡ください。",
     "web":"Web開発",
     "web_intro":"これらのWebサイト・Webアプリは、すべてローカル環境でホスティングされている",
