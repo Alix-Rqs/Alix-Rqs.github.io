@@ -67,6 +67,56 @@
     "monitoring":"SIEM & Monitoring",
     "splunk":"Splunk - notions",
     "systems":"Systèmes",
-    "certif":"Certifications"
+    "certif":"Certifications",
     
+
+
+    
+    "legal": {"title": "Crédits & Mentions Légales", "legal_title": "Mentions Légales", 
+    "publication":
+     {"title": "Directeur de Publication",
+      "text1": "Au sens de l’article ",
+      "link":"93-2",
+      "text2":"de la loi n° 82-652 du 29 juillet 1982.",
+      "text3": "Alix RUQUOIS, étudiant en première année de BUT Réseaux & Télécoms à l'université d'Artois."
+    },
+    "hosting": 
+     {"title": "Hébergement du site",
+      "text1": "Ce site est hébergé par",
+      "link": "GitHub Pages",
+      "text2": "GitHub, Inc. – 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis."
+    },
+    "privacy": 
+     {"title": "Protection des informations nominatives",
+      "text1": "Conformément à la loi n°",
+      "link":"78-17",
+      "text2":"du 6 janvier 1978, relative à l’Informatique, aux fichiers et aux Libertés (articles 38, 39, 40), vous disposez d’un droit d’accès, de rectification et de suppression des données vous concernant, en ligne sur ce site.",
+      "text3": "Pour demander une modification, rectification ou suppression des données vous concernant, il vous suffit d’envoyer un courrier par voie électronique",
+      "link2": "au webmaster",
+      "text4": "ou par voie postale en justifiant de votre identité."
+    },
+    "terms_title": "Conditions d'utilisation",
+    "intellectual": {
+      "title": "Propriété intellectuelle",
+      "text1": "L'ensemble de ce site relève de la législation française et internationale sur le droit d'auteur et la propriété intellectuelle. Toute exploitation à des fins commerciales est interdite.",
+      "text2": "La reproduction de tout ou partie de ce site sur un support électronique quel qu'il soit est formellement interdite sauf autorisation expresse du directeur de la publication."
+    },
+    "credits_title": "Crédits",
+    "software": {
+      "title": "Logiciels utilisés",
+      "text": "Ce site a été réalisé à l'aide de la bibliothèque javascript",
+      "link": "gsap",
+      "details": "(animations SVG)."
+    },
+    "visuals": {
+      "title": "Visuels",
+      "text1": "Les icônes affichées sur le site font parties des icônes libres de droits disponibles sur",
+      "link1": "Opensvg.dev",
+      "text2": "Les logos et visuels des projets présents sur ce site sont la propriété de leur détenteur respectif.",
+      "text3": "Les arrières plans sont issus du site",
+      "link2": "wallpaperaccess",
+      "details": "et libres d'utilisation pour un usage personnel."
+    }
+  }
+
 }

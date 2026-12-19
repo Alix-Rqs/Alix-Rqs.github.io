@@ -67,6 +67,55 @@
     "monitoring":"SIEM & Monitoring",
     "splunk":"Splunk - basics",
     "systems":"Systems",
-    "certif":"Certifications"
+    "certif":"Certifications",
     
+    
+    "legal": {
+        "title": "Credits & Legal Notice",
+        "legal_title": "Legal Notice",
+        "publication": {
+            "title": "Publication Director",
+            "text1": "Pursuant to Article ",
+            "link": "93-2",
+            "text2": " of French Law No. 82-652 of July 29, 1982.",
+            "text3": "Alix RUQUOIS, first-year student in the Bachelor of Technology in Networks and Telecommunications at the University of Artois."
+        },
+        "hosting": {
+            "title": "Website Hosting",
+            "text1": "This website is hosted by",
+            "link": "GitHub Pages",
+            "text2": "GitHub, Inc. – 88 Colin P Kelly Jr St, San Francisco, CA 94107, United States."
+        },
+        "privacy": {
+            "title": "Personal Data Protection",
+            "text1": "In accordance with French Law No. ",
+            "link": "78-17",
+            "text2": " of January 6, 1978, relating to data processing, files and individual freedoms (Articles 38, 39 and 40), you have the right to access, rectify and delete personal data concerning you that is available on this website.",
+            "text3": "To request the modification, correction or deletion of your personal data, simply send an email to",
+            "link2": "the website administrator",
+            "text4": "or send a letter by post, providing proof of your identity."
+        },
+        "terms_title": "Terms of Use",
+        "intellectual": {
+            "title": "Intellectual Property",
+            "text1": "This entire website is subject to French and international copyright and intellectual property laws. Any commercial use is prohibited.",
+            "text2": "Reproduction of all or part of this website on any electronic medium whatsoever is strictly prohibited without the express permission of the publication director."
+        },
+        "credits_title": "Credits",
+        "software": {
+            "title": "Software Used",
+            "text": "This website was created using the JavaScript library",
+            "link": "GSAP",
+            "details": "(SVG animations)."
+        },
+        "visuals": {
+            "title": "Visual Assets",
+            "text1": "The icons displayed on this website are royalty-free icons available from",
+            "link1": "OpenSVG.dev",
+            "text2": "The logos and visuals used in the projects featured on this website are the property of their respective owners.",
+            "text3": "The backgrounds are sourced from",
+            "link2": "WallpaperAccess",
+            "details": "and are available for personal use."
+        }
+    }
 }
