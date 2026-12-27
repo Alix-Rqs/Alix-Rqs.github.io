@@ -2,13 +2,20 @@
 const overlay = document.getElementById("overlay")
 overlay.addEventListener('click',(e)=>{
     if (e.target === overlay){
-        overlay.style.opacity=0
-
-        setTimeout(() => {
-            overlay.style.display="none"
-        }, 200);
+        hide(overlay)
     }
 })
+const full_screen = document.getElementById("full-screen")
+full_screen.addEventListener('click',()=>{
+        hide(full_screen)
+    }
+)
+document.addEventListener("keydown",(event)=>{
+    if (event.key === "Escape"){
+        hide(full_screen)
+    }
+})
+
 
 close_btn = document.getElementById("close_box")
 close_btn.addEventListener("click",()=>{
@@ -106,6 +113,13 @@ function scroll_right(target){
     targ.scrollLeft+=600
 }
 
+
+function hide(element){
+    element.style.opacity=0
+    setTimeout(() => {
+        element.style.display="none"
+    }, 200);
+}
 
 
 //Waves' auto translation
@@ -205,7 +219,7 @@ pro_boxes.forEach((box) => {
     });
 
     box.addEventListener('click',()=>{
-        overlay.style.display="block"
+        overlay.style.display="flex"
         setTimeout(() => {
                    overlay.style.opacity="1"
  
@@ -221,6 +235,10 @@ pro_boxes.forEach((box) => {
         s_text.forEach((el)=>{
             const new_el = document.createElement("p")
             new_el.innerHTML = el.innerHTML
+
+            if (el.classList.contains("AC")){
+                new_el.classList.add("AC")
+            }
             b_text_box.appendChild(new_el)
         })
 
@@ -231,6 +249,9 @@ pro_boxes.forEach((box) => {
         const tot_vid = s_title.getAttribute("data-vid")
         const tot_img = s_title.getAttribute("data-img")
         const pro_name = s_title.getAttribute('data-name')
+        const full_screen = document.getElementById("full-screen")
+        const full_screen_img = full_screen.querySelector("img")
+
         let img_wrapper = document.querySelector(".img_wrapper")
 
         img_wrapper.textContent= "";
@@ -250,8 +271,16 @@ pro_boxes.forEach((box) => {
         if (tot_img){
             for (let i = 0; i < tot_img; i++) {
                 const new_img = `<img id="ov_${i}" src='./static/images/projects/${pro_name}${i}.png'>`
+                
                 img_wrapper.insertAdjacentHTML("beforeend", new_img)
                 img_selection_zone.appendChild(document.createElement("span"))
+
+                const inserted_img = document.getElementById(`ov_${i}`)
+                inserted_img.addEventListener("click",()=>{
+                    full_screen.style.display ="flex"
+                    full_screen.style.opacity="1"
+                    full_screen_img.src = inserted_img.src
+                })
         }
 
        images = [...document.querySelector(".img_wrapper").children]
@@ -268,12 +297,17 @@ pro_boxes.forEach((box) => {
 
 
 // SAE pro
+
 sae_block = document.querySelectorAll('.SAE')
 sae_block.forEach((block)=>{
     block.addEventListener('click',(e)=>{
         if (!e.target.closest(".SAE_down")){
-            down = block.querySelector(".SAE_down")
+            const down = block.querySelector(".SAE_down")
             down.classList.toggle("hidden")
+            const vignettes = down.querySelectorAll(".SAE_pro")
+            vignettes.forEach((vignette)=>{
+                vignette.classList.toggle("hidden")
+            })
         }
     })
 

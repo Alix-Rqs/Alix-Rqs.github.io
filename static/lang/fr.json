@@ -55,8 +55,8 @@
     "sysnet_pro5":{"title":"MITM Proxy","content":["Développement de trois scripts Python avec Scapy pour apprendre à intercepter et manipuler les paquets circulants sur le réseau","ARP poisoning entre une cible et un routeur","Interception, modifications et relais des requêtes réseau."]},
     "sysnet_pro6":{"title":"Mini SOC Lab","content":["Kibana et Elasticsearch déployés sur une VM Debian, accédée à distance via un VPN WireGuard","Elastic Agent installé sur un Raspberry Pi, collectant et envoyant les logs système et ceux de Suricata","Suricata tourne sur le Raspberry Pi et surveille l'interface utilisée par hostapd en mode AP"]},
 
-    "administrate":"Administrer",
-    "connect":"Connecter",
+    "administrate":{"title":"Administrer","sae101":{"title":"Hygiène informatique et cybersécurité","content":{"intro":"Réalisation du cours ","link":"« Introduction à la cybersécurité »","outro":" de cisco","item1":"Présentation sur les risques liés aux fuites de données","item2":"AC11.02 : Fondements des systèmes numériques","item3":"AC11.04 : Principes des systèmes d'exploitation","item4":"AC11.05 : Identifier les dysfonctionnements"}}},
+"connect":{"title":"Connecter","sae103":{"title":"Découvrir un dispositif de transmission","content":{"intro":"Simulations d'un \"bout de ligne de transmission\" de câbles Ethernet à l'aide des logiciels LTSpice ","item1":"Visualisation d'un câble passe-bas et mesure de sa bande-passante selon différentes fréquences ","item2":"AC12.01 : Mesurer et analyser les signaux","item3":"AC12.03 : Déployer des supports de transmission","item4":"AC12.05 : Communiquer avec un tiers"}}},
     "programming":"Programmer",
 
     "skills_intro":"Technologies et outils avec lesquels je suis familier :",

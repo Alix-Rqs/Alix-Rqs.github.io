@@ -547,25 +547,34 @@
                             <img src="./static/images/administrer.png">
                         </div>
                         <div class="subright">
-                            <h3 data-i18n="administrate">Administrer</h3>
+                            <h3 data-i18n="administrate.title">Administrer</h3>
                         </div>
                     </div>
                     <div class="SAE_down hidden">
-                        <div class="SAE_pro vignette pro_box">
+                        <div class="SAE_pro vignette pro_box hidden">
                             <img src="./static/images/shield.png">
-                            <span id="SAE-101">Hygiène informatique et cybersécurité</span>
-                            <div style="display:none">
-                                <h3 data-name="sae101_" data-img="1">Hygiène informatique et cybersécurité</h3>
-                                <ul>
-                                    <li>Réalisation du cours <a href='https://www.netacad.com/fr/courses/introduction-to-cybersecurity' target="_blank">« Introduction à la cybersécurité »</a> de cisco </li>
-                                    <li>Présentation sur les risques liés aux fuites de données</li>
-                                    <li>AC11.02 : Fondements des systèmes numériques</li>
-                                    <li>AC11.04 : Principes des systèmes d'exploitation</li>
-                                    <li>AC11.05 : Identifier les dysfonctionnements</li>
-                                </ul>
-                            </div>
-                        </div>
+                            <span id="SAE-101" data-i18n="administrate.sae101.title">
+                            Hygiène informatique et cybersécurité
+                        </span>
 
+                        <div style="display:none">
+                            <h3 data-name="sae101_" data-img="1" data-i18n="administrate.sae101.title">
+                                Hygiène informatique et cybersécurité
+                            </h3>
+
+                            <ul>
+                                 <li>
+                                    <span data-i18n="administrate.sae101.content.intro">Réalisation du cours </span>
+                                    <a href="https://www.netacad.com/fr/courses/introduction-to-cybersecurity" target="_blank" data-i18n="administrate.sae101.content.link">« Introduction à la cybersécurité »</a>
+                                    <span data-i18n="administrate.sae101.content.outro"> de cisco</span>
+                                </li>
+                                <li data-i18n="administrate.sae101.content.item1">Présentation sur les risques liés aux fuites de données</li>
+                                <li data-i18n="administrate.sae101.content.item2" class="AC">AC11.02 : Fondements des systèmes numériques</li>
+                                <li data-i18n="administrate.sae101.content.item3" class="AC">AC11.04 : Principes des systèmes d'exploitation</li>
+                                <li data-i18n="administrate.sae101.content.item4" class="AC">AC11.05 : Identifier les dysfonctionnements</li>
+                            </ul>
+                        </div>
+                        </div>
                     </div>
                     <img class="open_skills_menu" src="./static/images/arrow.png">
 
@@ -577,26 +586,34 @@
                             <img src="./static/images/connecter.png">
                         </div>
                         <div class="subright">
-                            <h3 data-i18n="connect">Connecter</h3>
+                            <h3 data-i18n="connect.title">Connecter</h3>
                         </div>
-                    </div>
-                     <div class="SAE_down hidden">
-                        <div class="SAE_pro vignette pro_box">
-                            <img src="./static/images/cable.png">
-                            <span>Découvrir un dispositif de transmission</span>
-                            <div style="display:none">
-                                <h3 data-name="sae103_" data-img="3">Découvrir un dispositif de transmission</h3>
-                                <ul>
-                                    <li>Simulations d'un "bout de ligne de transmission" de câbles Ethernet à l'aide des logiciels LTSpice <a href="#ov_0">(1)</a> et MatLab <a href="#ov_2">(3)</a></li>
-                                    <li>Visualisation d'un câble passe-bas et mesure de sa bande-passante selon différentes fréquences <a href="#ov_1">(2)</a></li>
-                                    <li>AC12.01 : Mesurer et analyser les signaux</li>
-                                    <li>AC12.03 : Déployer des supports de transmission</li>
-                                    <li>AC12.05 : Communiquer avec  un tiers</li>
-                                </ul>
-                            </div>
                         </div>
 
-                    </div>
+                        <div class="SAE_down hidden">
+                            <div class="SAE_pro vignette pro_box hidden">
+                                <img src="./static/images/cable.png">
+                                <span data-i18n="connect.sae103.title">Découvrir un dispositif de transmission</span>
+                                <div style="display:none">
+                                    <h3 data-name="sae103_" data-img="3" data-i18n="connect.sae103.title">Découvrir un dispositif de transmission</h3>
+                                    <ul>
+                                        <li>
+                                            <span data-i18n="connect.sae103.content.intro">Simulations d'un "bout de ligne de transmission" de câbles Ethernet à l'aide des logiciels LTSpice </span>
+                                            <a href="#ov_0">(1)</a>
+                                            et MatLab
+                                            <a href="#ov_2">(3)</a>
+                                        </li>
+                                        <li>
+                                            <span data-i18n="connect.sae103.content.item1">Visualisation d'un câble passe-bas et mesure de sa bande-passante selon différentes fréquences </span>
+                                            <a href="#ov_1">(2)</a>
+                                        </li>
+                                        <li data-i18n="connect.sae103.content.item2" class="AC">AC12.01 : Mesurer et analyser les signaux</li>
+                                        <li data-i18n="connect.sae103.content.item3" class="AC">AC12.03 : Déployer des supports de transmission</li>
+                                        <li data-i18n="connect.sae103.content.item4" class="AC">AC12.05 : Communiquer avec un tiers</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     <img class="open_skills_menu" src="./static/images/arrow.png">
 
                 </div>
@@ -610,19 +627,19 @@
                         </div>
                     </div>
                      <div class="SAE_down hidden">
-                       <div class="SAE_pro vignette pro_box">
+                       <div class="SAE_pro vignette pro_box hidden">
                             <img src="./static/images/json.png">
                             <span id="SAE-103">Traiter des données</span>
                             <div style="display:none">
                                 <h3 data-name="sae105_" data-img="0">Traiter des données (En cours)</h3>
                                 <ul>
                                     <li>Qualité des cours d’eau — Comment certains paramètres mesurés varient-ils selon les stations et les times ? <a href="https://www.data.gouv.fr/dataservices/hubeau-qualite-des-cours-deau">Source des données</a></li>
-                                    <li>AC13.01 : Utiliser un système informatique</li>
-                                    <li>AC13.02 : Lire, corriger, modifier un programme</li>
-                                    <li>AC13.03 : Traduire un algorithme</li>
-                                    <li>AC13.04 : Technologies d'un site Web</li>
-                                    <li>AC13.05 : Mécanismes de gestion de données</li>
-                                    <li>AC13.06 : Développement et travail collaboratif</li>
+                                    <li class="AC">AC13.01 : Utiliser un système informatique</li>
+                                    <li class="AC">AC13.02 : Lire, corriger, modifier un programme</li>
+                                    <li class="AC">AC13.03 : Traduire un algorithme</li>
+                                    <li class="AC">AC13.04 : Technologies d'un site Web</li>
+                                    <li class="AC">AC13.05 : Mécanismes de gestion de données</li>
+                                    <li class="AC">AC13.06 : Développement et travail collaboratif</li>
                                 </ul>
                             </div>
                         </div> 
@@ -797,9 +814,6 @@
                 <div class="center">
                     <div class="assets_section">
                         <div class="img_wrapper">
-                            <img data-num=0 src="./static/images/spotify.png">
-                            <img data-num=1 src="./static/images/uph.png">
-                            <img data-num=2 src="./static/images/jdr.png">
 
                         </div>
                         <div class="img_selection">
@@ -809,14 +823,20 @@
                         </div>
                     </div>
                     <div class="explanation_section">
-                        <p>Hosting multiple websites with Nginx <br>Securing traffic with OpenSSL <br>Local DNS using dnsmasq<br>Nginx reverse Proxy and Gunicorn setup for Flask applications
-                        </p>
                     </div>
                 </div>
             </div>
         </div>
 
+        
 
+
+    </div>
+
+    <div id="full-screen">
+            <div class="img_container">
+                <img src="./static/images/projects/AP0.png">
+            </div>
     </div>
 
 </body>

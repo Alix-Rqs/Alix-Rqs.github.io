@@ -54,8 +54,8 @@
     "sysnet_pro5":{"title":"MITMプロキシ","content":["Scapyを使用した3つのプログラムの開発","パケットの受信、書き換え、転送機能"]},
     "sysnet_pro6":{"title":"Mini SOC Lab","content":["KibanaとElasticsearchをDebianのVM上に構築し、WireGuard VPN経由でアクセス","Raspberry PiにElastic Agentを導入し、 Suricataとシステムのログを収集してElasticsearchに送信","Raspberry Pi上でSuricataを稼働させ、hostapdがAPモードで使うインターフェイスを監視"]},
 
-    "administrate":"管理",
-    "connect":"接続",
+    "administrate":{"title":"管理","sae101":{"title":"Hygiène informatique et cybersécurité","content":{"intro":"Réalisation du cours ","link":"« Introduction à la cybersécurité »","outro":" de cisco","item1":"Présentation sur les risques liés aux fuites de données","item2":"AC11.02 : Fondements des systèmes numériques","item3":"AC11.04 : Principes des systèmes d'exploitation","item4":"AC11.05 : Identifier les dysfonctionnements"}}},
+"connect":{"title":"接続","sae103":{"title":"Découvrir un dispositif de transmission","content":{"intro":"Simulations d'un \"bout de ligne de transmission\" de câbles Ethernet à l'aide des logiciels LTSpice ","item1":"Visualisation d'un câble passe-bas et mesure de sa bande-passante selon différentes fréquences ","item2":"AC12.01 : Mesurer et analyser les signaux","item3":"AC12.03 : Déployer des supports de transmission","item4":"AC12.05 : Communiquer avec un tiers"}}},
     "programming":"プログラミング",
 
     "skills_intro":"馴染みのある技術・ツール :",
